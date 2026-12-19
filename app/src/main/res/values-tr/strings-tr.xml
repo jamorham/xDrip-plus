@@ -37,6 +37,7 @@
     <string name="pref_header_cloud_storage">Bulut Depolama</string>
     <string name="auto_configure_title">Otomatik Yapılandır</string>
     <string name="prefs_auto_config_summary">Barkod kullanarak otomatik yapılandır.</string>
+    <string name="auto_config_cam_title">Kamera</string>
     <string name="scan_share2_barcode">Paylaşım barkod tara</string>
     <string name="pref_share2_scan_barcode_summary">Veya paylaşılan alıcıdaki barkodu tarayın</string>
     <!-- MongoDB Settings -->
@@ -1825,4 +1826,9 @@
     <string name="glupro_disconnected">Bağlı değil</string>
     <string name="glupro_connected">Bağlandı</string>
     <string name="glupro_start_time">Açılma Zamanı</string>
+    <string name="li3_expired">Süresi Bitmiş</string>
+    <string name="li3_setup">Kurulum</string>
+    <string name="li3_credential_ready">İndirildi</string>
+    <string name="li3_email">E-posta</string>
+    <string name="li3_lookup_blank">E-posta ve şifre girin</string>
 </resources>
